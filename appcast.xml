@@ -6,6 +6,32 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Anifora</title>
         <item>
+            <title>0.2.15</title>
+            <pubDate>Wed, 09 Dec 2026 15:52:03 +0100</pubDate>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>0.2.15</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.45 -apple-system,Helvetica,sans-serif;margin:0 4px}ul{padding-left:1.3em}li{margin:0 0 .45em}code{font-family:ui-monospace,Menlo,monospace}</style>
+<ul>
+<li><strong>The Winter Trees</strong> (⇧⌘T, and a tile on Home): three talent trees for the winter — <strong>Sweet Spot</strong>, with Zone 2 at its roots, <strong>Zone 5</strong> and <strong>Sprint</strong>. Every workout of a tree you ride to the end, with its blocks held, earns a point in that tree — on any road or journey day, and the same blocks held on a road without a workout count too. Spend points on the next rank: the next workout, a little longer or harder — one path up each tree to its top, about 31 counted rides for all three (10–15 weeks at two to three a week). Nothing is ever due. A tree you leave alone for two weeks goes rusty and one ride polishes it; a rest stop lights when your form is far below zero. Round tiles light by themselves when your rides show the change — an hour of zone 2 with a steady heart, a new 5-second best. A spider chart shows you against your own start. Start them, pause them, or hand over to <em>Back after an illness</em>.</li>
+<li><strong>Twenty-two new workouts</strong>: the Zone 5 ladder (VO2max 8x1, 30/15s in sets, 4x4, 5x4, 5x5, and Rønnestad's 3 × 13 in the library), a <strong>Sprint</strong> family (spin-ups, controlled ERG accelerations to 150, 175 and 200 % of FTP, seated and standing sprints, 30-second sprints, a race finish) and Sweet Spot 4x15 and Summit 2x30. Each sprint is on your gears, between zone 2 before it and zone 1 after.</li>
+<li><strong>A sprint starts in your sprint gear</strong>, and before a long zone 5 rep a cue says whether it fits the reserve you have left.</li>
+<li><strong>Sprints wait for the warm-up.</strong> Skip into a sprint too early and the workout holds zone 2 and says "Sprints open in 4:10" until you are warm. It never fails the workout.</li>
+<li><strong>Your FTP learns from your rides.</strong> Every real effort — a set, a best, a sprint — is weighed against your power curve; the FTP is confirmed, raised or lowered, and you are told why on the ride's summary and on Progress. After a set of minute-long reps the app asks <strong>"How much longer could you have held that?"</strong> — five taps, never required; your answer teaches it most. Typing your own FTP always wins, and a switch on Progress makes it advise only.</li>
+<li><strong>The trees' next workout on the start line</strong>: <strong>WINTER · SWEET SPOT 3X12 · … MIN</strong> beside + Workout adds it to the road with one click.</li>
+</ul>
+<ul>
+<li><strong>Plans has its own tile on Home</strong>, beside Explore, Workouts, Journeys and Packages, and its own page (⇧⌘P): choose a plan, start it, and see where you stand — the steps done, what comes next, and <strong>Ride on a road…</strong> for the step that is due. The Plans… button under the week opens the same page.</li>
+<li><strong>A plan step that was not saved can still count.</strong> If you rode a step but the ride was not saved, or it stopped before its end, the Plans page has <strong>Already rode step 1? Count it as done…</strong> — say whether it was today, yesterday or two days ago, answer the two taps, and the next step opens a day after it. A ride that stopped short also has <strong>Count it anyway</strong> on its summary.</li>
+<li><strong>On a road's or a journey's start line</strong> the plan's step has <strong>RODE IT?</strong> beside it: count a step you rode but could not save, answer the two taps there, and add the next step to the day with one click.</li>
+<li><strong>A plan shows the step you are on.</strong> After symptoms came back and a stage started again, the bar and Home still counted every session ridden ("3 of 4 done" while Step 1 was due again). They now count the steps behind you, and the plan's list ticks them and marks the one up next.</li>
+<li><strong>Your FTP is steadier.</strong> Efforts under two minutes never raise it, sets of 30/15s are no longer read as a failure of the FTP, and a ride can no longer move it the opposite way to what it showed.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Sotirios-Efstathiou/anifora-releases/releases/download/updates/Anifora-0.2.15-17.zip" length="21595793" type="application/octet-stream" sparkle:edSignature="zDEPzd87iELQkIPdRUhETL73NDE7WkKDrTiXo3omhIaKSX8PRcaR1F8i83lJb7dp8JNvbZbmP61VLIj1bavSDA=="/>
+        </item>
+        <item>
             <title>0.2.14</title>
             <pubDate>Wed, 25 Nov 2026 16:45:27 +0100</pubDate>
             <sparkle:version>16</sparkle:version>
@@ -52,32 +78,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/Sotirios-Efstathiou/anifora-releases/releases/download/updates/Anifora-0.2.13-15.zip" length="21034319" type="application/octet-stream" sparkle:edSignature="WF+es8H1e7HzWfqsrdd/gdleY7NgCqbyEfdoZY2RYJKdVhU7BrgSY2NwNjkqTLPhTYrDC5FdHPQ+lDehsbsiBg=="/>
         </item>
-        <item>
-            <title>0.2.12</title>
-            <pubDate>Sun, 01 Nov 2026 22:31:37 +0100</pubDate>
-            <sparkle:version>14</sparkle:version>
-            <sparkle:shortVersionString>0.2.12</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.45 -apple-system,Helvetica,sans-serif;margin:0 4px}ul{padding-left:1.3em}li{margin:0 0 .45em}code{font-family:ui-monospace,Menlo,monospace}</style>
-<ul>
-<li><strong>Point at a workout to see its watts.</strong> Hover the shape of any workout — in the library, while riding, in the builder — and the block under the pointer shows its watts for you, % of FTP, zone, length, when it starts, its cadence and which rep of a set it is.</li>
-<li><strong>A workout's whole page.</strong> Click a workout's shape or name in the library: its figures, every block in your watts (a set as "3 ×"), its minutes in each zone, and the times you rode it. Rename and Load are there too, and on the card's right-click menu.</li>
-<li><strong>Find workouts by zone.</strong> The library's new zone menu shows only the workouts with Endurance, Threshold or VO₂max minutes, the most first; the filter now also finds a workout by its file name.</li>
-<li><strong>Sweet Spot and Zone 2 families.</strong> 23 new workouts. Sweet Spot from 30 minutes to 90 (2 × 8 up to 3 × 20 and 2 × 30), and five more ways to ride the 3 × 12: in steps (88–91–94%), with surges, with cadence changes, as over-unders, and as a pyramid or a countdown. Zone 2 from 45 minutes to two hours, plus a cadence pyramid, spin-ups, low cadence, waves, tempo touches and a fast finish. The library now shelves workouts by family, shortest first, and a sweet spot block is called that on hover.</li>
-</ul>
-<ul>
-<li><strong>A workout added mid-journey.</strong> Riding a journey on your gears, <strong>+ WORKOUT</strong> beside the mode (top left, also in the menu) puts a workout on the road from that moment: ERG holds its watts and you ride on along the journey, rest stops and sights as before. When it is done you are back on your gears.</li>
-<li><strong>Journeys: a day counts only in a saving point.</strong> Stop anywhere you did not choose <strong>Rest here</strong> (or a detour's town) and the day is lost — it used to keep 90 %. A stop you did not choose (a shutdown, the trainer gone) still keeps everything, and the journey page's Saving points switch still turns the rule off. Before every start, the journey page and the start line say how far the next saving point is, how much climbing, and how long at your Z2 — the Bonette: 48.9 km, 1,592 m up, about 2 h 40 at 208 W.</li>
-<li><strong>Freiburg – Nice: places to stop on the passes.</strong> 26 hotels, refuges and restaurants on the long stretches between villages are saving points now (a bed on the journey card), from the Bonette's Halte 2000, Restefond and Camp des Fourches to the Refuge Napoléon on the Izoard and the Col du Glandon's restaurant — nowhere on the road is more than 25 km from a place to rest.</li>
-<li><strong>The zone rings fill while you collect.</strong> With no weekly target set, a ring stayed empty even while you collected minutes in it; it now fills against the goal you are collecting.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/Sotirios-Efstathiou/anifora-releases/releases/download/updates/Anifora-0.2.12-14.zip" length="20987288" type="application/octet-stream" sparkle:edSignature="stS9RFMaSu/UK3L9A4P1KW5W3uQ8ovXin22XQd6e3WDzGQx5gAcw3bA9q3K+1VcXwComT+9u5TVSJ0hKcg6RDg=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 3pdV1PT7mWYYknf5al9CXcskmkAuwJ0VhkCVSMxftUSXpd6D3r7Y0JE9gG7sKbsG+ecsKxHH0tAW03zYLga3Bg==
-length: 12914
+edSignature: djpjnfnSBor2D86TEvjUrAQ1r3gNcwYbFYs2k6ZrLlftziugLc0Vm8cl5SvpcBIhr9saC+kZQmvXdRt4mhf5BA==
+length: 14088
 -->
