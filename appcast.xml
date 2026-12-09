@@ -6,6 +6,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Anifora</title>
         <item>
+            <title>0.2.16</title>
+            <pubDate>Wed, 09 Dec 2026 17:18:35 +0100</pubDate>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>0.2.16</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.45 -apple-system,Helvetica,sans-serif;margin:0 4px}ul{padding-left:1.3em}li{margin:0 0 .45em}code{font-family:ui-monospace,Menlo,monospace}</style>
+<ul>
+<li><strong>Hover a tree tile to see what it is</strong>: what it trains, where you stand on it and what to do now — ride it, spend a point on it, or what it waits for — its workouts with their minutes, and what else counts for it in your own watts. Over the trees, <strong>RIDE NEXT</strong> names the workout to ride, with Ride on a road….</li>
+<li><strong>A workout you stop early still counts for what you held.</strong> Stop Sweet Spot 3x12 after two blocks and it counts as the 2 × 10 you already have. The same holds for a free ride, a climb or any other workout.</li>
+<li><strong>A block is a whole effort.</strong> For an 8-minute sweet spot block, only an effort of the whole 8 minutes averaging sweet spot counts — unbroken by easy riding; eight 1-minute bursts between easy minutes never fill it, and a sprint never lifts a tempo effort into one. The tile's card says the watts and minutes.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Sotirios-Efstathiou/anifora-releases/releases/download/updates/Anifora-0.2.16-18.zip" length="21612722" type="application/octet-stream" sparkle:edSignature="yjkwrI3i/iSnTs7FLxLogaL7mH4aNCsx/Ar9Fef1WYHATOQEgX3MZY+1uq+F9yIUdq2Ns4s3/jpI1obSV1zJBA=="/>
+        </item>
+        <item>
             <title>0.2.15</title>
             <pubDate>Wed, 09 Dec 2026 15:52:03 +0100</pubDate>
             <sparkle:version>17</sparkle:version>
@@ -54,33 +70,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/Sotirios-Efstathiou/anifora-releases/releases/download/updates/Anifora-0.2.14-16.zip" length="21209478" type="application/octet-stream" sparkle:edSignature="uBDPIdbfPDxcmofW8bPUWEsFixmLUIzB10DegnCoIhRuhbey06M4kWy0DWhxHG2ZeVmOayRktv1QAFb3mbIMBw=="/>
         </item>
-        <item>
-            <title>0.2.13</title>
-            <pubDate>Sun, 08 Nov 2026 22:55:27 +0100</pubDate>
-            <sparkle:version>15</sparkle:version>
-            <sparkle:shortVersionString>0.2.13</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.45 -apple-system,Helvetica,sans-serif;margin:0 4px}ul{padding-left:1.3em}li{margin:0 0 .45em}code{font-family:ui-monospace,Menlo,monospace}</style>
-<ul>
-<li><strong>Every ride is on a real road.</strong> Home asks for a road first; the Free ride tile is now <strong>Explore</strong>. A workout is added to the road with <strong>+ WORKOUT</strong> at the top of the ride screen — before the start or during the ride — and <strong>Stop workout</strong> in the ride menu takes it off, on your gears on the same road. Picking a workout in the library or from Home opens the road picker, your last road chosen.</li>
-<li><strong>Hold a climb in a zone during a workout.</strong> The climb card's zones now work in a workout too: pick one and the workout waits at the foot (its panel dims and says so), the trainer holds the zone's watts to the top, and the workout goes on from the very second it stopped. <strong>Resume</strong> (R) brings it back sooner.</li>
-<li><strong>An effort on the climbs you meet.</strong> Where a climb is a one-to-eight-minute effort for you, the card offers a sixth chip with its time and watts — worked out like the hill repeats, to use up your reserve at the top — and it shimmers softly: high-intensity minutes to be had here. Key 6. On every road and on journeys.</li>
-<li><strong>You can always see what sets your watts.</strong> The panel in charge — the workout, the climb card, the power bar's pin, a Collect goal, or your gears — carries a faint glow in its colour.</li>
-<li><strong>More than one workout in a ride.</strong> When a workout is done, <strong>Another workout</strong> on its panel puts the next one on the road where you are. <strong>Switch workout…</strong> in the ride menu swaps the one you are riding for another, from that second on. It is all saved as one ride: its title names every workout, each gets its own block scorecard, and the FIT file has a lap per block of each. Works on every road and on journeys.</li>
-<li><strong>Explore is where you find a road.</strong> Its left side asks how much time you have; the other filters fold under <strong>More filters</strong>, and every road in the list shows its profile. Climbs and My roads left Home: <strong>Manage</strong> in Explore opens them, for renaming, survey heights and deleting.</li>
-<li><strong>Always the 3D world.</strong> "Leave 3D" is gone from the ride menu; the flat screen only takes over if the Mac runs short of memory. How a climb reaches the trainer moved from the ride menu to Devices.</li>
-<li><strong>One riding position.</strong> Tops, hoods, drops and aero (and ↑ ↓ to switch) are gone: everyone rides on the hoods, the air drag worked out from your height and weight.</li>
-<li><strong>After a workout, an easy gear for the road you are on.</strong> A workout that ended on a climb used to leave you in a gear picked for the flat.</li>
-<li><strong>How hard a journey is, for you.</strong> The journey's page says its hardest stretch — the longest ride from one saving point to the next, timed at the top of your Z2 — and from what W/kg the journey is built for (Freiburg – Nice: the climb to the Col de Turini, 1.8 W/kg and up). If it is longer for you, the page says what FTP would bring it within 2 h 20. Nothing is locked: whether to ride it is your choice. The time to the next saving point is now at the top of Z2 too.</li>
-<li><strong>No more chevrons on the road.</strong> The road's own colours show how steep it is; the switch in the menu is gone with them.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/Sotirios-Efstathiou/anifora-releases/releases/download/updates/Anifora-0.2.13-15.zip" length="21034319" type="application/octet-stream" sparkle:edSignature="WF+es8H1e7HzWfqsrdd/gdleY7NgCqbyEfdoZY2RYJKdVhU7BrgSY2NwNjkqTLPhTYrDC5FdHPQ+lDehsbsiBg=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: djpjnfnSBor2D86TEvjUrAQ1r3gNcwYbFYs2k6ZrLlftziugLc0Vm8cl5SvpcBIhr9saC+kZQmvXdRt4mhf5BA==
-length: 14088
+edSignature: 1qzvrAtDlrgMhNh1PvleKvrb5DQf83IMp0H6Ay1hZahIIZyrUsDMcI6lrgb2L6jtZyzPNX0CiW4r8gzuas6uAg==
+length: 11630
 -->
